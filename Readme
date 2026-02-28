@@ -1,0 +1,29 @@
+# Dynamic Programming Solutions: 2D vs 1D Optimization
+
+This repository contains C++ solutions for a specific probability problem involving success streaks, comparing different Dynamic Programming (DP) approaches.
+
+It highlights the difference in performance and complexity between a **top-down 2D memoization** approach and an **optimized 1D iterative** approach.
+
+## 📁 Files Description
+
+### 1. `compare_algorithms.cpp`
+This file contains the experimental setup. It compares the execution time of the 2D recursive approach (`f_2a`) and the optimized 1D iterative approach (`g_2c`) for increasing values of $N$. It also includes a function to increase the stack size to handle deep recursion in the 2D approach.
+
+### 2. `recursive_memo.cpp`
+A direct implementation of the 2D recursive approach with memoization.
+* **Approach:** Top-down recursion.
+* **State:** `(x, y)` representing remaining attempts and current streak.
+
+### 3. `iterative_optimized.cpp`
+An optimized version of the solution.
+* **Approach:** Bottom-up iterative approach (or 1D memoization).
+* **State:** `x` representing the total length of the sequence.
+
+## 🚀 How to Compile and Run
+
+You need a C++ compiler (like `g++`). 
+
+### Running the Comparison Experiment
+```bash
+g++ -O3 compare_algorithms.cpp -o experiment
+./experiment
